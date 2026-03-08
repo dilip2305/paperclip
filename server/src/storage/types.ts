@@ -41,7 +41,8 @@ export interface PutFileInput {
   namespace: string;
   originalFilename: string | null;
   contentType: string;
-  body: Buffer;
+  body: Buffer | Readable;
+  byteSize?: number;
 }
 
 export interface PutFileResult {
