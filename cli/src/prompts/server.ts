@@ -140,7 +140,7 @@ export async function promptServer(opts?: {
     auth = {
       baseUrlMode: "explicit",
       publicBaseUrl: urlInput.trim().replace(/\/+$/, ""),
-      disableSignUp: false,
+      disableSignUp: currentAuth?.disableSignUp ?? false,
     };
   } else if (currentAuth?.baseUrlMode === "explicit" && currentAuth.publicBaseUrl) {
     auth = {
